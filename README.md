@@ -119,7 +119,3 @@ Prompts for name, email, and cities → adds to Google Sheet + sends welcome ema
 - **Welcome email** — sent automatically when a new user signs up via `signup.py`
 - **Personalized** — each user only gets alerts for their chosen cities
 
----
-
-## 📌 Resume Line
-> Engineered an automated flight price monitoring system integrating SerpApi Google Flights, Google Sheets (Sheety), and Gmail SMTP with multi-user support, price history logging, and real-time personalized deal alerts from Delhi to global destinations.
